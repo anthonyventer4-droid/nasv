@@ -1,16 +1,18 @@
 {
-  "date": "2026-12-01",
-  "dayIndex": 1065,
-  "generatedAt": "2026-12-01T15:04:42.080Z",
+  "date": "2026-12-02",
+  "dayIndex": 1066,
+  "generatedAt": "2026-12-02T20:47:50.826Z",
   "word": {
-    "word": "Halloween",
-    "phonetic": "/ˌhaləˈwiːn/",
-    "pos": "noun",
-    "definition": "The night of 31 October, traditionally associated with ghosts and costumes.",
-    "example": "The children carved lanterns for Halloween.",
-    "origin": "Contraction of All Hallows' Even.",
+    "word": "Insouciant",
+    "phonetic": "/ɪnˈsuːsɪənt/",
+    "pos": "adjective",
+    "definition": "Showing a casual lack of concern; carefree and unbothered.",
+    "example": "He gave an insouciant shrug and carried on whistling.",
+    "origin": "French, from in- ‘not’ + soucier ‘to trouble’.",
     "synonyms": [
-      "All Hallows' Eve"
+      "carefree",
+      "nonchalant",
+      "unconcerned"
     ]
   }
 }
