@@ -1,18 +1,18 @@
 {
-  "date": "2026-12-02",
-  "dayIndex": 1066,
-  "generatedAt": "2026-12-02T20:47:50.826Z",
+  "date": "2026-12-04",
+  "dayIndex": 1068,
+  "generatedAt": "2026-12-04T00:26:05.525Z",
   "word": {
-    "word": "Insouciant",
-    "phonetic": "/ɪnˈsuːsɪənt/",
-    "pos": "adjective",
-    "definition": "Showing a casual lack of concern; carefree and unbothered.",
-    "example": "He gave an insouciant shrug and carried on whistling.",
-    "origin": "French, from in- ‘not’ + soucier ‘to trouble’.",
+    "word": "Kaleidoscope",
+    "phonetic": "/kəˈlʌɪdəskəʊp/",
+    "pos": "noun",
+    "definition": "A constantly changing pattern or sequence of elements.",
+    "example": "The festival was a kaleidoscope of music, colour, and food.",
+    "origin": "Greek kalos ‘beautiful’ + eidos ‘form’ + -scope.",
     "synonyms": [
-      "carefree",
-      "nonchalant",
-      "unconcerned"
+      "medley",
+      "array",
+      "montage"
     ]
   }
 }

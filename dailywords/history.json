@@ -1,5 +1,10 @@
 [
   {
+    "date": "2026-12-04",
+    "word": "Kaleidoscope",
+    "definition": "A constantly changing pattern or sequence of elements."
+  },
+  {
     "date": "2026-12-02",
     "word": "Insouciant",
     "definition": "Showing a casual lack of concern; carefree and unbothered."
@@ -143,10 +148,5 @@
     "date": "2026-11-04",
     "word": "Idyllic",
     "definition": "Extremely happy, peaceful, or picturesque."
-  },
-  {
-    "date": "2026-11-03",
-    "word": "Resilience",
-    "definition": "The capacity to recover quickly from difficulties; toughness."
   }
 ]
