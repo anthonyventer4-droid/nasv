@@ -1,18 +1,17 @@
 {
-  "date": "2026-12-05",
-  "dayIndex": 1069,
-  "generatedAt": "2026-12-05T06:48:57.784Z",
+  "date": "2026-12-06",
+  "dayIndex": 1070,
+  "generatedAt": "2026-12-06T06:36:14.395Z",
   "word": {
-    "word": "Labyrinth",
-    "phonetic": "/ˈlab(ə)rɪnθ/",
+    "word": "Nocturne",
+    "phonetic": "/ˈnɒktəːn/",
     "pos": "noun",
-    "definition": "A complicated, irregular network of passages; an intricate maze.",
-    "example": "The old town was a labyrinth of narrow, twisting lanes.",
-    "origin": "Greek labyrinthos, the maze of the Minotaur.",
+    "definition": "A short musical composition, typically for piano, evoking the night.",
+    "example": "She played a gentle nocturne as the room fell dark.",
+    "origin": "French, from Latin nocturnus ‘of the night’.",
     "synonyms": [
-      "maze",
-      "warren",
-      "network"
+      "serenade",
+      "night piece"
     ]
   }
 }
