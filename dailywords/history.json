@@ -1,5 +1,10 @@
 [
   {
+    "date": "2026-12-07",
+    "word": "Petrichor",
+    "definition": "The pleasant, earthy smell produced when rain falls on dry soil."
+  },
+  {
     "date": "2026-12-06",
     "word": "Nocturne",
     "definition": "A short musical composition, typically for piano, evoking the night."
@@ -143,10 +148,5 @@
     "date": "2026-11-07",
     "word": "Aplomb",
     "definition": "Self-confidence or assurance, especially in a demanding situation."
-  },
-  {
-    "date": "2026-11-06",
-    "word": "Cascade",
-    "definition": "A small waterfall, or a process whereby something happens in a series of stages."
   }
 ]
