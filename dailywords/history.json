@@ -1,5 +1,10 @@
 [
   {
+    "date": "2026-12-08",
+    "word": "Ephemeral",
+    "definition": "Lasting for a very short time; fleeting and transient."
+  },
+  {
     "date": "2026-12-07",
     "word": "Petrichor",
     "definition": "The pleasant, earthy smell produced when rain falls on dry soil."
@@ -143,10 +148,5 @@
     "date": "2026-11-08",
     "word": "Verdant",
     "definition": "Green with grass or other rich vegetation; lush."
-  },
-  {
-    "date": "2026-11-07",
-    "word": "Aplomb",
-    "definition": "Self-confidence or assurance, especially in a demanding situation."
   }
 ]

@@ -1,17 +1,18 @@
 {
-  "date": "2026-12-07",
-  "dayIndex": 1071,
-  "generatedAt": "2026-12-07T07:05:44.924Z",
+  "date": "2026-12-08",
+  "dayIndex": 1072,
+  "generatedAt": "2026-12-08T10:21:50.994Z",
   "word": {
-    "word": "Petrichor",
-    "phonetic": "/ˈpɛtrɪkɔːr/",
-    "pos": "noun",
-    "definition": "The pleasant, earthy smell produced when rain falls on dry soil.",
-    "example": "After the long drought, the first storm filled the air with petrichor.",
-    "origin": "Greek petra ‘stone’ + ichor, the fluid said to flow in the veins of the gods.",
+    "word": "Ephemeral",
+    "phonetic": "/ɪˈfɛm(ə)rəl/",
+    "pos": "adjective",
+    "definition": "Lasting for a very short time; fleeting and transient.",
+    "example": "The beauty of the cherry blossom is ephemeral, gone within a week.",
+    "origin": "Greek ephēmeros ‘lasting only a day’.",
     "synonyms": [
-      "earthiness",
-      "after-rain scent"
+      "fleeting",
+      "transient",
+      "momentary"
     ]
   }
 }
