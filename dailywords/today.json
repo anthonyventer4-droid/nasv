@@ -1,18 +1,17 @@
 {
-  "date": "2026-12-08",
-  "dayIndex": 1072,
-  "generatedAt": "2026-12-08T10:21:50.994Z",
+  "date": "2026-12-09",
+  "dayIndex": 1073,
+  "generatedAt": "2026-12-09T10:26:23.510Z",
   "word": {
-    "word": "Ephemeral",
-    "phonetic": "/ɪˈfɛm(ə)rəl/",
-    "pos": "adjective",
-    "definition": "Lasting for a very short time; fleeting and transient.",
-    "example": "The beauty of the cherry blossom is ephemeral, gone within a week.",
-    "origin": "Greek ephēmeros ‘lasting only a day’.",
+    "word": "Sonder",
+    "phonetic": "/ˈsɒndər/",
+    "pos": "noun",
+    "definition": "The realization that each passer-by is living a life as vivid and complex as your own.",
+    "example": "Standing in the crowd, a wave of sonder reminded her how many stories surrounded her.",
+    "origin": "Coined by John Koenig in the Dictionary of Obscure Sorrows.",
     "synonyms": [
-      "fleeting",
-      "transient",
-      "momentary"
+      "empathy",
+      "awareness"
     ]
   }
 }
