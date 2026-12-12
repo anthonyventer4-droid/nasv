@@ -1,5 +1,10 @@
 [
   {
+    "date": "2026-12-12",
+    "word": "Mellifluous",
+    "definition": "Sweet or musical; pleasant to hear."
+  },
+  {
     "date": "2026-12-11",
     "word": "Halcyon",
     "definition": "Denoting a period of time in the past that was idyllically happy and peaceful."
@@ -143,10 +148,5 @@
     "date": "2026-11-12",
     "word": "Sublime",
     "definition": "Of such excellence, grandeur, or beauty as to inspire great admiration or awe."
-  },
-  {
-    "date": "2026-11-11",
-    "word": "Meander",
-    "definition": "To follow a winding course; to wander aimlessly and idly."
   }
 ]
