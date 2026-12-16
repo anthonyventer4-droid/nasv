@@ -1,5 +1,10 @@
 [
   {
+    "date": "2026-12-16",
+    "word": "Quixotic",
+    "definition": "Exceedingly idealistic; unrealistic and impractical."
+  },
+  {
     "date": "2026-12-15",
     "word": "Wanderlust",
     "definition": "A strong desire to travel and explore the world."
@@ -143,10 +148,5 @@
     "date": "2026-11-16",
     "word": "Lucid",
     "definition": "Expressed clearly; easy to understand; mentally sharp."
-  },
-  {
-    "date": "2026-11-15",
-    "word": "Kindle",
-    "definition": "To light or set alight; to arouse or inspire an emotion."
   }
 ]
