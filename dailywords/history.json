@@ -1,5 +1,10 @@
 [
   {
+    "date": "2026-12-17",
+    "word": "Ebullient",
+    "definition": "Cheerful and full of energy; overflowing with enthusiasm."
+  },
+  {
     "date": "2026-12-16",
     "word": "Quixotic",
     "definition": "Exceedingly idealistic; unrealistic and impractical."
@@ -143,10 +148,5 @@
     "date": "2026-11-17",
     "word": "Cornucopia",
     "definition": "An abundant supply of good things; a horn of plenty."
-  },
-  {
-    "date": "2026-11-16",
-    "word": "Lucid",
-    "definition": "Expressed clearly; easy to understand; mentally sharp."
   }
 ]
