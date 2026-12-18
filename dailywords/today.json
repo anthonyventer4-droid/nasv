@@ -1,18 +1,18 @@
 {
-  "date": "2026-12-17",
-  "dayIndex": 1081,
-  "generatedAt": "2026-12-17T05:10:08.862Z",
+  "date": "2026-12-18",
+  "dayIndex": 1082,
+  "generatedAt": "2026-12-18T04:37:31.814Z",
   "word": {
-    "word": "Ebullient",
-    "phonetic": "/ɪˈbʌlɪənt/",
-    "pos": "adjective",
-    "definition": "Cheerful and full of energy; overflowing with enthusiasm.",
-    "example": "The ebullient host greeted every guest with a burst of laughter.",
-    "origin": "Latin ebullire ‘to boil up’.",
+    "word": "Nadir",
+    "phonetic": "/ˈneɪdɪə/",
+    "pos": "noun",
+    "definition": "The lowest or most unsuccessful point in a situation.",
+    "example": "The team's nadir came after five straight defeats.",
+    "origin": "Arabic naẓīr ‘opposite (to the zenith)’.",
     "synonyms": [
-      "exuberant",
-      "buoyant",
-      "elated"
+      "rock bottom",
+      "low point",
+      "trough"
     ]
   }
 }
