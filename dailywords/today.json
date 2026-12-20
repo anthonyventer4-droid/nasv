@@ -1,18 +1,18 @@
 {
-  "date": "2026-12-19",
-  "dayIndex": 1083,
-  "generatedAt": "2026-12-19T04:29:42.955Z",
+  "date": "2026-12-20",
+  "dayIndex": 1084,
+  "generatedAt": "2026-12-20T04:14:42.761Z",
   "word": {
-    "word": "Effervescent",
-    "phonetic": "/ˌɛfəˈvɛs(ə)nt/",
-    "pos": "adjective",
-    "definition": "Vivacious and enthusiastic; bubbling with liveliness.",
-    "example": "Her effervescent personality lit up the entire room.",
-    "origin": "Latin effervescere ‘to boil up, foam’.",
+    "word": "Solitude",
+    "phonetic": "/ˈsɒlɪtjuːd/",
+    "pos": "noun",
+    "definition": "The state or situation of being alone, often by choice and peacefully.",
+    "example": "He craved the solitude of the mountains after a hectic week.",
+    "origin": "Latin solitudo, from solus ‘alone’.",
     "synonyms": [
-      "bubbly",
-      "vivacious",
-      "sparkling"
+      "seclusion",
+      "privacy",
+      "isolation"
     ]
   }
 }
