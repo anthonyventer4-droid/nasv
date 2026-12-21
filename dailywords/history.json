@@ -1,5 +1,10 @@
 [
   {
+    "date": "2026-12-21",
+    "word": "Zephyr",
+    "definition": "A soft, gentle breeze."
+  },
+  {
     "date": "2026-12-20",
     "word": "Solitude",
     "definition": "The state or situation of being alone, often by choice and peacefully."
@@ -143,10 +148,5 @@
     "date": "2026-11-21",
     "word": "Solace",
     "definition": "Comfort or consolation in a time of distress or sadness."
-  },
-  {
-    "date": "2026-11-20",
-    "word": "Iridescent",
-    "definition": "Showing luminous colours that seem to change when seen from different angles."
   }
 ]

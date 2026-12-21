@@ -1,18 +1,18 @@
 {
-  "date": "2026-12-20",
-  "dayIndex": 1084,
-  "generatedAt": "2026-12-20T04:14:42.761Z",
+  "date": "2026-12-21",
+  "dayIndex": 1085,
+  "generatedAt": "2026-12-21T04:44:19.400Z",
   "word": {
-    "word": "Solitude",
-    "phonetic": "/ˈsɒlɪtjuːd/",
+    "word": "Zephyr",
+    "phonetic": "/ˈzɛfə/",
     "pos": "noun",
-    "definition": "The state or situation of being alone, often by choice and peacefully.",
-    "example": "He craved the solitude of the mountains after a hectic week.",
-    "origin": "Latin solitudo, from solus ‘alone’.",
+    "definition": "A soft, gentle breeze.",
+    "example": "A warm zephyr drifted across the meadow at dusk.",
+    "origin": "Greek Zephuros, god of the west wind.",
     "synonyms": [
-      "seclusion",
-      "privacy",
-      "isolation"
+      "breeze",
+      "draught",
+      "current"
     ]
   }
 }
