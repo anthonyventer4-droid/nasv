@@ -1,18 +1,18 @@
 {
-  "date": "2026-12-21",
-  "dayIndex": 1085,
-  "generatedAt": "2026-12-21T04:44:19.400Z",
+  "date": "2026-12-22",
+  "dayIndex": 1086,
+  "generatedAt": "2026-12-22T05:59:39.076Z",
   "word": {
-    "word": "Zephyr",
-    "phonetic": "/ˈzɛfə/",
-    "pos": "noun",
-    "definition": "A soft, gentle breeze.",
-    "example": "A warm zephyr drifted across the meadow at dusk.",
-    "origin": "Greek Zephuros, god of the west wind.",
+    "word": "Nefarious",
+    "phonetic": "/nɪˈfɛːrɪəs/",
+    "pos": "adjective",
+    "definition": "Wicked, villainous, or criminal in nature.",
+    "example": "The detective uncovered a nefarious scheme to defraud investors.",
+    "origin": "Latin nefarius, from nefas ‘wrong, crime’.",
     "synonyms": [
-      "breeze",
-      "draught",
-      "current"
+      "villainous",
+      "iniquitous",
+      "heinous"
     ]
   }
 }
