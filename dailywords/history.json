@@ -1,5 +1,10 @@
 [
   {
+    "date": "2026-12-23",
+    "word": "Panacea",
+    "definition": "A solution or remedy for all difficulties or diseases."
+  },
+  {
     "date": "2026-12-22",
     "word": "Nefarious",
     "definition": "Wicked, villainous, or criminal in nature."
@@ -143,10 +148,5 @@
     "date": "2026-11-23",
     "word": "Whimsical",
     "definition": "Playfully quaint or fanciful, especially in an appealing way."
-  },
-  {
-    "date": "2026-11-22",
-    "word": "Vivid",
-    "definition": "Producing powerful, clear images in the mind; intensely bright."
   }
 ]
