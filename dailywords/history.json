@@ -1,5 +1,10 @@
 [
   {
+    "date": "2026-12-24",
+    "word": "Resilience",
+    "definition": "The capacity to recover quickly from difficulties; toughness."
+  },
+  {
     "date": "2026-12-23",
     "word": "Panacea",
     "definition": "A solution or remedy for all difficulties or diseases."
@@ -143,10 +148,5 @@
     "date": "2026-11-24",
     "word": "Zenith",
     "definition": "The time at which something is most powerful or successful; the highest point."
-  },
-  {
-    "date": "2026-11-23",
-    "word": "Whimsical",
-    "definition": "Playfully quaint or fanciful, especially in an appealing way."
   }
 ]
