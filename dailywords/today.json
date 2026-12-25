@@ -1,18 +1,18 @@
 {
-  "date": "2026-12-24",
-  "dayIndex": 1088,
-  "generatedAt": "2026-12-24T05:27:33.018Z",
+  "date": "2026-12-25",
+  "dayIndex": 1089,
+  "generatedAt": "2026-12-25T05:11:19.855Z",
   "word": {
-    "word": "Resilience",
-    "phonetic": "/rɪˈzɪlɪəns/",
-    "pos": "noun",
-    "definition": "The capacity to recover quickly from difficulties; toughness.",
-    "example": "The community's resilience after the flood inspired the whole nation.",
-    "origin": "Latin resilire ‘to leap back’.",
+    "word": "Idyllic",
+    "phonetic": "/ɪˈdɪlɪk/",
+    "pos": "adjective",
+    "definition": "Extremely happy, peaceful, or picturesque.",
+    "example": "They spent an idyllic afternoon by the lake.",
+    "origin": "Greek eidyllion ‘little picture’.",
     "synonyms": [
-      "fortitude",
-      "grit",
-      "buoyancy"
+      "heavenly",
+      "blissful",
+      "picturesque"
     ]
   }
 }
