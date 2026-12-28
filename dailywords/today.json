@@ -1,18 +1,18 @@
 {
-  "date": "2026-12-27",
-  "dayIndex": 1091,
-  "generatedAt": "2026-12-27T04:56:19.644Z",
+  "date": "2026-12-28",
+  "dayIndex": 1092,
+  "generatedAt": "2026-12-28T05:26:35.640Z",
   "word": {
-    "word": "Cascade",
-    "phonetic": "/kaˈskeɪd/",
+    "word": "Aplomb",
+    "phonetic": "/əˈplɒm/",
     "pos": "noun",
-    "definition": "A small waterfall, or a process whereby something happens in a series of stages.",
-    "example": "A cascade of errors followed the single missed deadline.",
-    "origin": "Italian cascata, from cascare ‘to fall’.",
+    "definition": "Self-confidence or assurance, especially in a demanding situation.",
+    "example": "She handled the hostile questions with remarkable aplomb.",
+    "origin": "French à plomb ‘according to the plummet, perpendicular’.",
     "synonyms": [
-      "waterfall",
-      "torrent",
-      "flood"
+      "poise",
+      "composure",
+      "self-assurance"
     ]
   }
 }
