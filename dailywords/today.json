@@ -1,18 +1,18 @@
 {
-  "date": "2026-12-29",
-  "dayIndex": 1093,
-  "generatedAt": "2026-12-29T06:29:15.114Z",
+  "date": "2026-12-30",
+  "dayIndex": 1094,
+  "generatedAt": "2026-12-30T05:35:27.584Z",
   "word": {
-    "word": "Verdant",
-    "phonetic": "/ˈvəːd(ə)nt/",
-    "pos": "adjective",
-    "definition": "Green with grass or other rich vegetation; lush.",
-    "example": "The verdant hills rolled endlessly toward the horizon.",
-    "origin": "Old French verdoyant, from verdoyer ‘be green’.",
+    "word": "Gossamer",
+    "phonetic": "/ˈɡɒsəmə/",
+    "pos": "noun",
+    "definition": "A fine, filmy substance; something extremely light, thin, and delicate.",
+    "example": "The dress was made of a gossamer so light it seemed to float.",
+    "origin": "Middle English, probably ‘goose summer’, a mild period when geese were eaten.",
     "synonyms": [
-      "lush",
-      "leafy",
-      "green"
+      "cobweb",
+      "filament",
+      "spider-silk"
     ]
   }
 }

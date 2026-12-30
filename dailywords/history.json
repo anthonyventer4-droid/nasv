@@ -1,5 +1,10 @@
 [
   {
+    "date": "2026-12-30",
+    "word": "Gossamer",
+    "definition": "A fine, filmy substance; something extremely light, thin, and delicate."
+  },
+  {
     "date": "2026-12-29",
     "word": "Verdant",
     "definition": "Green with grass or other rich vegetation; lush."
@@ -143,10 +148,5 @@
     "date": "2026-11-30",
     "word": "Galvanize",
     "definition": "To shock or excite someone into taking decisive action."
-  },
-  {
-    "date": "2026-11-29",
-    "word": "Fastidious",
-    "definition": "Very attentive to accuracy and detail; hard to please."
   }
 ]
