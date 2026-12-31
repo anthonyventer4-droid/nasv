@@ -1,5 +1,10 @@
 [
   {
+    "date": "2026-12-31",
+    "word": "Incandescent",
+    "definition": "Emitting light as a result of being heated; full of strong emotion; brilliant."
+  },
+  {
     "date": "2026-12-30",
     "word": "Gossamer",
     "definition": "A fine, filmy substance; something extremely light, thin, and delicate."
@@ -143,10 +148,5 @@
     "date": "2026-12-01",
     "word": "Halloween",
     "definition": "The night of 31 October, traditionally associated with ghosts and costumes."
-  },
-  {
-    "date": "2026-11-30",
-    "word": "Galvanize",
-    "definition": "To shock or excite someone into taking decisive action."
   }
 ]
