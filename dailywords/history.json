@@ -1,5 +1,10 @@
 [
   {
+    "date": "2027-01-01",
+    "word": "Meander",
+    "definition": "To follow a winding course; to wander aimlessly and idly."
+  },
+  {
     "date": "2026-12-31",
     "word": "Incandescent",
     "definition": "Emitting light as a result of being heated; full of strong emotion; brilliant."
@@ -143,10 +148,5 @@
     "date": "2026-12-02",
     "word": "Insouciant",
     "definition": "Showing a casual lack of concern; carefree and unbothered."
-  },
-  {
-    "date": "2026-12-01",
-    "word": "Halloween",
-    "definition": "The night of 31 October, traditionally associated with ghosts and costumes."
   }
 ]

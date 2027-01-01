@@ -1,18 +1,18 @@
 {
-  "date": "2026-12-31",
-  "dayIndex": 1095,
-  "generatedAt": "2026-12-31T05:37:18.408Z",
+  "date": "2027-01-01",
+  "dayIndex": 1096,
+  "generatedAt": "2027-01-01T05:56:33.276Z",
   "word": {
-    "word": "Incandescent",
-    "phonetic": "/ɪnkanˈdɛs(ə)nt/",
-    "pos": "adjective",
-    "definition": "Emitting light as a result of being heated; full of strong emotion; brilliant.",
-    "example": "The critic gave the performance an incandescent review.",
-    "origin": "Latin incandescere ‘to glow’.",
+    "word": "Meander",
+    "phonetic": "/mɪˈandə/",
+    "pos": "verb",
+    "definition": "To follow a winding course; to wander aimlessly and idly.",
+    "example": "We let the conversation meander across a dozen topics.",
+    "origin": "From the Maiandros, a notably winding river in ancient Turkey.",
     "synonyms": [
-      "glowing",
-      "radiant",
-      "brilliant"
+      "wind",
+      "wander",
+      "ramble"
     ]
   }
 }
